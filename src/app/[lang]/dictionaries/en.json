@@ -16,10 +16,10 @@
     "eyebrow": "Product studio · Ulaanbaatar",
     "lead": "Building tomorrow’s Mongolia:",
     "rotating": [
-      "apps people use every day",
-      "products for ambitious companies",
-      "experiences you can walk into",
-      "design that earns trust"
+      "mobile apps",
+      "web platforms",
+      "interactive installations",
+      "product design"
     ],
     "body": "Drive Minds is a product studio from Ulaanbaatar. We design and build mobile apps, web platforms and interactive experiences for companies in Mongolia and beyond.",
     "primary": "Start a project",
@@ -30,11 +30,11 @@
   },
   "services": {
     "eyebrow": "What we do",
-    "title": "One team, from first sketch to launch day.",
+    "title": "We design and build apps, websites and interactive installations.",
     "items": [
       {
         "title": "Product engineering",
-        "body": "iOS and Android apps, web platforms and the backends behind them. Built to keep working long after we hand them over.",
+        "body": "iOS and Android apps, web platforms and the backends behind them.",
         "tags": [
           "Mobile apps",
           "Web apps",
@@ -44,7 +44,7 @@
       },
       {
         "title": "Design",
-        "body": "UI/UX, design systems and brand identity, made for the people who will actually use the product.",
+        "body": "UI/UX, design systems and brand identity.",
         "tags": [
           "UI/UX",
           "Design systems",
@@ -54,7 +54,7 @@
       },
       {
         "title": "Interactive",
-        "body": "Games, booths and installations. Body tracking and touch walls that people remember after the event.",
+        "body": "Games, event booths and installations, including body tracking and touch screens.",
         "tags": [
           "Games",
           "Event installations",
@@ -66,8 +66,8 @@
   },
   "work": {
     "eyebrow": "Selected work",
-    "title": "Small team. Real clients. Shipped.",
-    "note": "Full case studies coming soon.",
+    "title": "Recent projects",
+    "note": "More case studies coming soon.",
     "items": [
       {
         "client": "Game Dev Mongolia",
@@ -128,7 +128,7 @@
   },
   "process": {
     "eyebrow": "How we work",
-    "title": "Clear scope. Fixed price. No surprises.",
+    "title": "Scope and price agreed before we start.",
     "steps": [
       {
         "title": "Discovery",
@@ -147,7 +147,7 @@
         "body": "We grow it, test it hard and hand everything over."
       }
     ],
-    "promisesTitle": "What you always get",
+    "promisesTitle": "Every project includes",
     "promises": [
       "A fixed price for the agreed scope",
       "Payments tied to delivered milestones",
@@ -156,57 +156,122 @@
     ]
   },
   "beliefs": {
-    "eyebrow": "What we believe",
+    "eyebrow": "Principles",
     "items": [
       {
-        "title": "Mongolia deserves world-class software.",
-        "body": "Our banks, schools and startups should have products as good as anything made in Seoul or San Francisco. That’s the bar we build to."
+        "title": "Build to an international standard.",
+        "body": "Companies here should get software as good as anything built abroad."
       },
       {
-        "title": "Ship small, then ship again.",
-        "body": "An MVP in real hands teaches more than a perfect plan."
+        "title": "Launch early, then improve.",
+        "body": "A working MVP with real users teaches more than a long plan."
       },
       {
-        "title": "Say the price out loud.",
-        "body": "Clear scope and fixed numbers. Trust starts with the proposal."
+        "title": "Clear pricing.",
+        "body": "Fixed scope and fixed price, written down before work starts."
       },
       {
-        "title": "Small team, senior hands.",
-        "body": "The people you meet are the people who build it."
+        "title": "You work with the people building it.",
+        "body": "The people you talk to are the ones doing the design and code."
       }
     ]
   },
   "team": {
-    "eyebrow": "The team",
-    "title": "Four people. Every discipline.",
+    "eyebrow": "Who we are",
+    "title": "Team",
     "members": [
       {
         "id": "temuulen",
         "name": "Temuulen A.",
-        "role": "Lead · Engineer"
+        "role": "Lead · Game & product",
+        "linkedin": "https://www.linkedin.com/in/temuulen-cyber/",
+        "experience": [
+          {
+            "company": "Mythern Studio",
+            "logo": "mythern",
+            "role": "Founder"
+          },
+          {
+            "company": "Noodel Games",
+            "logo": "noodel",
+            "role": "Game designer"
+          }
+        ]
       },
       {
         "id": "bilguudei",
         "name": "Bilguudei B.",
-        "role": "Lead engineer"
+        "role": "Lead engineer",
+        "linkedin": "https://www.linkedin.com/in/bilguudei-baljinnyam-1bb8a4176/",
+        "experience": [
+          {
+            "company": "Microsoft",
+            "logo": "microsoft",
+            "role": "Software engineer"
+          },
+          {
+            "company": "JetBrains",
+            "logo": "jetbrains",
+            "role": "Software engineer"
+          }
+        ]
       },
       {
         "id": "myanganbayar",
         "name": "Myanganbayar M.",
-        "role": "Backend engineer"
+        "role": "Backend engineer",
+        "linkedin": "https://www.linkedin.com/in/myanganbayar-martbayasgalan-74b276238/",
+        "experience": [
+          {
+            "company": "Khan Bank",
+            "logo": "khanbank",
+            "role": "Process development engineer"
+          }
+        ]
       },
       {
-        "id": "uchral",
-        "name": "Uchral G.",
-        "role": "Designer · Front end"
+        "id": "murun",
+        "name": "Murun B.",
+        "role": "Machine learning engineer",
+        "linkedin": "https://www.linkedin.com/in/murunb1/",
+        "experience": [
+          {
+            "company": "Golomt Bank",
+            "logo": "golomt",
+            "role": "Machine learning engineer"
+          },
+          {
+            "company": "MCS Group",
+            "logo": "mcs",
+            "role": "IT specialist"
+          }
+        ]
+      },
+      {
+        "id": "enkhtushig",
+        "name": "Enkhtushig E.",
+        "role": "Software & robotics engineer",
+        "linkedin": "https://www.linkedin.com/in/enkhtushigenkhbat/",
+        "experience": [
+          {
+            "company": "Ford Motor Company",
+            "logo": "ford-motor",
+            "role": "Robotics"
+          },
+          {
+            "company": "Fibo",
+            "logo": "fibo",
+            "role": "Founding engineer"
+          }
+        ]
       }
     ],
-    "hiring": "We’re growing. If you want to build with us, say hi."
+    "hiring": "Interested in joining? Email us at"
   },
   "contact": {
     "eyebrow": "Start a project",
-    "title": "Have something worth building?",
-    "body": "Tell us what you’re working on and we’ll get back to you with next steps.",
+    "title": "Tell us about your project.",
+    "body": "Send a short description and we’ll reply with next steps.",
     "name": "Your name",
     "email": "Email",
     "company": "Company",

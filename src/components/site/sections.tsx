@@ -14,9 +14,9 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
     <section className="relative overflow-hidden">
       {/* Oversized mark bleeding off the right edge, echoing the poster mockup */}
       <Mark
-        className="pointer-events-none absolute top-1/2 -right-[14vw] hidden size-[54vw] max-w-none -translate-y-1/2 animate-in opacity-[0.97] duration-1000 fade-in slide-in-from-right-24 lg:block xl:-right-[8vw] xl:size-[46vw]"
+        className="pointer-events-none absolute top-1/2 -right-[14vw] hidden size-[min(54vw,720px)] max-w-none -translate-y-1/2 animate-in opacity-[0.97] duration-1000 fade-in slide-in-from-right-24 lg:block xl:-right-[8vw] xl:size-[min(46vw,720px)]"
       />
-      <Container className="relative flex min-h-[calc(100dvh-4rem)] flex-col justify-center py-20 lg:py-28">
+      <Container className="relative flex flex-col pt-14 pb-20 lg:pt-20 lg:pb-28">
         <div className="max-w-3xl lg:max-w-[52%]">
           <Eyebrow className="mb-8 text-brand">{t.eyebrow}</Eyebrow>
           <h1 className="font-display text-[2.1rem] leading-[1.12] font-semibold tracking-tight sm:text-5xl lg:text-6xl xl:text-[4rem]">
@@ -230,29 +230,72 @@ export function Team({ t }: { t: Dictionary["team"] }) {
       <Container>
         <Eyebrow className="mb-6 text-brand">{t.eyebrow}</Eyebrow>
         <SectionTitle>{t.title}</SectionTitle>
-        <ul className="mt-16 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
+        <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {t.members.map((m) => (
-            <li key={m.id}>
-              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-paper">
+            <li key={m.id} className="flex flex-col rounded-3xl bg-paper p-7 lg:p-8">
+              <div className="flex items-center gap-5">
                 <Image
                   src={`/team/${m.id}.jpg`}
                   alt={m.name}
-                  fill
-                  sizes="(min-width: 1024px) 25vw, 50vw"
-                  className="object-cover grayscale transition duration-500 hover:grayscale-0"
+                  width={160}
+                  height={160}
+                  className="size-28 shrink-0 rounded-full object-cover ring-4 ring-white"
                 />
+                <div className="min-w-0">
+                  <h3 className="font-display text-xl font-semibold">{m.name}</h3>
+                  <p className="mt-1 text-sm text-brand">{m.role}</p>
+                </div>
               </div>
-              <h3 className="mt-4 font-display text-lg font-semibold">{m.name}</h3>
-              <p className="text-sm text-ink/60">{m.role}</p>
+              <ul className="mt-7 flex-1 space-y-3 border-t border-ink/10 pt-6">
+                {m.experience.map((x) => (
+                  <li key={x.company} className="flex items-center gap-3">
+                    {x.logo ? (
+                      <Image
+                        src={`/logos/${x.logo}.png`}
+                        alt=""
+                        width={40}
+                        height={40}
+                        className="size-10 shrink-0 rounded-lg bg-white object-contain p-1 ring-1 ring-ink/10"
+                      />
+                    ) : (
+                      <span
+                        aria-hidden
+                        className="grid size-10 shrink-0 place-items-center rounded-lg bg-ink font-display text-sm font-semibold text-paper"
+                      >
+                        {x.company.charAt(0)}
+                      </span>
+                    )}
+                    <div className="min-w-0 leading-tight">
+                      <p className="font-semibold">{x.company}</p>
+                      <p className="text-sm text-ink/60">{x.role}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              {m.linkedin && (
+                <a
+                  href={m.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex items-center gap-1 self-start text-sm font-semibold text-ink/70 underline-offset-4 hover:text-brand hover:underline"
+                >
+                  LinkedIn
+                  <ArrowUpRight className="size-4" />
+                </a>
+              )}
             </li>
           ))}
+          <li className="flex flex-col justify-between rounded-3xl border border-dashed border-ink/20 p-7 lg:p-8">
+            <p className="text-lg leading-snug text-ink/75">{t.hiring}</p>
+            <a
+              href={`mailto:${site.email}`}
+              className="mt-8 inline-flex items-center gap-1 self-start font-semibold text-brand underline-offset-4 hover:underline"
+            >
+              {site.email}
+              <ArrowUpRight className="size-4" />
+            </a>
+          </li>
         </ul>
-        <p className="mt-14 text-ink/70">
-          {t.hiring}{" "}
-          <a href={`mailto:${site.email}`} className="font-semibold text-brand underline-offset-4 hover:underline">
-            {site.email}
-          </a>
-        </p>
       </Container>
     </section>
   );
