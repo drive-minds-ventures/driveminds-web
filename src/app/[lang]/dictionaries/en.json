@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "title": "Drive Minds — Product studio from Ulaanbaatar",
+    "description": "Drive Minds designs and builds mobile apps, web platforms and interactive experiences for companies in Mongolia and beyond."
+  },
+  "nav": {
+    "services": "Services",
+    "work": "Work",
+    "process": "Process",
+    "team": "Team",
+    "cta": "Start a project",
+    "switchLabel": "Монгол хэл",
+    "switchShort": "Монгол"
+  },
+  "hero": {
+    "eyebrow": "Product studio · Ulaanbaatar",
+    "lead": "Building tomorrow’s Mongolia:",
+    "rotating": [
+      "apps people use every day",
+      "products for ambitious companies",
+      "experiences you can walk into",
+      "design that earns trust"
+    ],
+    "body": "Drive Minds is a product studio from Ulaanbaatar. We design and build mobile apps, web platforms and interactive experiences for companies in Mongolia and beyond.",
+    "primary": "Start a project",
+    "secondary": "See our work"
+  },
+  "clients": {
+    "label": "We’ve built for"
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "One team, from first sketch to launch day.",
+    "items": [
+      {
+        "title": "Product engineering",
+        "body": "iOS and Android apps, web platforms and the backends behind them. Built to keep working long after we hand them over.",
+        "tags": [
+          "Mobile apps",
+          "Web apps",
+          "Backend & APIs",
+          "Integrations"
+        ]
+      },
+      {
+        "title": "Design",
+        "body": "UI/UX, design systems and brand identity, made for the people who will actually use the product.",
+        "tags": [
+          "UI/UX",
+          "Design systems",
+          "Brand identity",
+          "Prototyping"
+        ]
+      },
+      {
+        "title": "Interactive",
+        "body": "Games, booths and installations. Body tracking and touch walls that people remember after the event.",
+        "tags": [
+          "Games",
+          "Event installations",
+          "Motion tracking",
+          "Interactive web"
+        ]
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Selected work",
+    "title": "Small team. Real clients. Shipped.",
+    "note": "Full case studies coming soon.",
+    "items": [
+      {
+        "client": "Game Dev Mongolia",
+        "title": "Interactive website",
+        "body": "A playful landing page for Mongolia’s game developer community.",
+        "category": "Web",
+        "stack": "React · Vercel",
+        "visual": "gamedev",
+        "url": ""
+      },
+      {
+        "client": "Green Investment",
+        "title": "Gate loan app website",
+        "body": "Landing page for Gate, a mobile app for collateral-free loans of up to MNT 2,000,000.",
+        "category": "Web",
+        "stack": "",
+        "visual": "green-investment",
+        "url": ""
+      },
+      {
+        "client": "Invesco Fund",
+        "title": "Intelligent Finance website",
+        "body": "Landing page for Intelligent Finance, a fast collateral-free loan app.",
+        "category": "Web",
+        "stack": "",
+        "visual": "invesco",
+        "url": ""
+      },
+      {
+        "client": "Mongolian MBTI",
+        "title": "Personality test",
+        "body": "A personality quiz in Mongolian with a custom result algorithm.",
+        "category": "Web",
+        "stack": "React · Vercel",
+        "visual": "mbti",
+        "url": "https://16types.vercel.app"
+      },
+      {
+        "client": "UBrand",
+        "title": "Body-tracking game",
+        "body": "An event booth game that players control with their whole body.",
+        "category": "Interactive",
+        "stack": "Unity · C# · Azure Kinect",
+        "visual": "body",
+        "url": ""
+      },
+      {
+        "client": "Unitel",
+        "title": "ICT Expo interactive booth",
+        "body": "An infrared touch-frame simulation for Unitel’s stand at ICT Expo.",
+        "category": "Interactive",
+        "stack": "Construct 3 · JavaScript · Lua",
+        "visual": "touch",
+        "url": ""
+      }
+    ],
+    "visit": "Visit site"
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "Clear scope. Fixed price. No surprises.",
+    "steps": [
+      {
+        "title": "Discovery",
+        "body": "We learn your business and agree the scope in writing."
+      },
+      {
+        "title": "Design",
+        "body": "You see and approve every screen before we build it."
+      },
+      {
+        "title": "MVP",
+        "body": "A working product in users’ hands quickly, so we learn from real use."
+      },
+      {
+        "title": "Full product",
+        "body": "We grow it, test it hard and hand everything over."
+      }
+    ],
+    "promisesTitle": "What you always get",
+    "promises": [
+      "A fixed price for the agreed scope",
+      "Payments tied to delivered milestones",
+      "Source code that is fully yours",
+      "A defect warranty after launch"
+    ]
+  },
+  "beliefs": {
+    "eyebrow": "What we believe",
+    "items": [
+      {
+        "title": "Mongolia deserves world-class software.",
+        "body": "Our banks, schools and startups should have products as good as anything made in Seoul or San Francisco. That’s the bar we build to."
+      },
+      {
+        "title": "Ship small, then ship again.",
+        "body": "An MVP in real hands teaches more than a perfect plan."
+      },
+      {
+        "title": "Say the price out loud.",
+        "body": "Clear scope and fixed numbers. Trust starts with the proposal."
+      },
+      {
+        "title": "Small team, senior hands.",
+        "body": "The people you meet are the people who build it."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "The team",
+    "title": "Four people. Every discipline.",
+    "members": [
+      {
+        "id": "temuulen",
+        "name": "Temuulen A.",
+        "role": "Lead · Engineer"
+      },
+      {
+        "id": "bilguudei",
+        "name": "Bilguudei B.",
+        "role": "Lead engineer"
+      },
+      {
+        "id": "myanganbayar",
+        "name": "Myanganbayar M.",
+        "role": "Backend engineer"
+      },
+      {
+        "id": "uchral",
+        "name": "Uchral G.",
+        "role": "Designer · Front end"
+      }
+    ],
+    "hiring": "We’re growing. If you want to build with us, say hi."
+  },
+  "contact": {
+    "eyebrow": "Start a project",
+    "title": "Have something worth building?",
+    "body": "Tell us what you’re working on and we’ll get back to you with next steps.",
+    "name": "Your name",
+    "email": "Email",
+    "company": "Company",
+    "message": "What are you building?",
+    "submit": "Send message",
+    "or": "Prefer to talk?",
+    "subject": "New project inquiry"
+  },
+  "footer": {
+    "tagline": "Building tomorrow’s Mongolia.",
+    "location": "Ulaanbaatar, Mongolia",
+    "rights": "Drive Minds LLC"
+  }
+}
