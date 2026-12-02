@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Geologica, Manrope } from "next/font/google";
 import { getDictionary, hasLocale, locales } from "./dictionaries";
-import { site } from "@/config/site";
+import { site, siteUrl } from "@/config/site";
 import "../globals.css";
 
 // Both fonts include cyrillic-ext, which carries the Mongolian letters Ө/ө and Ү/ү.
@@ -29,7 +29,7 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {};
   const t = await getDictionary(lang);
   return {
-    metadataBase: new URL(site.url),
+    metadataBase: new URL(siteUrl),
     title: t.meta.title,
     description: t.meta.description,
     icons: { icon: "/icon.svg" },
@@ -43,6 +43,12 @@ export async function generateMetadata({
       siteName: site.name,
       locale: lang === "mn" ? "mn_MN" : "en_US",
       type: "website",
+      url: `/${lang}`,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t.meta.title,
+      description: t.meta.description,
     },
   };
 }

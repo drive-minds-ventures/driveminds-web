@@ -1,4 +1,11 @@
 // TODO: replace the placeholders below with real contact details before launch.
+// Absolute base URL for link previews (og:image needs a full URL).
+// Order: explicit NEXT_PUBLIC_SITE_URL → Vercel production domain → fallback below.
+const vercelProd = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (vercelProd ? `https://${vercelProd}` : "https://driveminds.mn");
+
 export const site = {
   name: "Drive Minds",
   url: "https://driveminds.mn", // TODO: confirm domain
