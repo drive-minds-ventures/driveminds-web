@@ -266,7 +266,8 @@
         ]
       }
     ],
-    "hiring": "Interested in joining? Email us at"
+    "hiring": "Interested in joining? Email us at",
+    "experienceLabel": "Past experience"
   },
   "contact": {
     "eyebrow": "Start a project",

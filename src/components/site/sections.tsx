@@ -249,7 +249,10 @@ export function Team({ t }: { t: Dictionary["team"] }) {
                   <p className="mt-1 text-sm text-brand">{m.role}</p>
                 </div>
               </div>
-              <ul className="mt-7 flex-1 space-y-3 border-t border-ink/10 pt-6">
+              <p className="mt-7 border-t border-ink/10 pt-6 text-xs font-semibold tracking-[0.14em] text-ink/45 uppercase">
+                {t.experienceLabel}
+              </p>
+              <ul className="mt-4 flex-1 space-y-3">
                 {m.experience.map((x) => (
                   <li key={x.company} className="flex items-center gap-3">
                     {x.logo ? (
