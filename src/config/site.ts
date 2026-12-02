@@ -9,15 +9,11 @@ export const site = {
   linkedin: "https://linkedin.com/", // TODO: company page URL
 };
 
-// Shown as text until each client approves use of their logo.
-export const clients = [
-  "Green Investment",
-  "Invesco Fund",
-  "Khan Bank",
-  "Unitel",
-  "Ministry of Environment and Tourism",
-  "Monfuji Global Skills Academy",
-  "Akaliko",
-  "UBrand",
-  "Game Dev Mongolia",
+// Client logos live in public/clients. Entries without a logo render as text.
+// "h" is a per-logo height class so wordmarks and badge-style logos look balanced.
+export const clients: { name: string; logo?: string; h?: string }[] = [
+  { name: "Green Investment (Gate)", logo: "gate", h: "h-10" },
+  { name: "Invesco Fund (Intelligent Finance)", logo: "invesco", h: "h-10 brightness-[0.55] contrast-150" },
+  { name: "Monfuji Global Skills Academy", logo: "monfuji", h: "h-8" },
+  { name: "Akaliko", logo: "akaliko", h: "h-7" },
 ];

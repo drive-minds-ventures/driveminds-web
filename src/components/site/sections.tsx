@@ -52,25 +52,28 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
 }
 
 export function Clients({ t }: { t: Dictionary["clients"] }) {
-  const row = [...clients, ...clients];
   return (
-    <section className="border-y border-ink/10 bg-paper py-8">
-      <Container>
-        <p className="mb-5 text-sm text-ink/55">{t.label}</p>
-      </Container>
-      <div className="relative overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)]">
-        <ul className="flex w-max animate-marquee gap-14 pr-14">
-          {row.map((c, i) => (
-            <li
-              key={i}
-              aria-hidden={i >= clients.length}
-              className="font-display text-xl font-semibold whitespace-nowrap text-ink/80 sm:text-2xl"
-            >
-              {c}
+    <section className="border-y border-ink/10 bg-paper py-10">
+      <Container className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-16">
+        <p className="shrink-0 text-sm text-ink/55">{t.label}</p>
+        <ul className="flex flex-wrap items-center gap-x-14 gap-y-6">
+          {clients.map((c) => (
+            <li key={c.name} className="flex h-12 items-center">
+              {c.logo ? (
+                // eslint-disable-next-line @next/next/no-img-element -- small static logos, sized by height
+                <img
+                  src={`/clients/${c.logo}.png`}
+                  alt={c.name}
+                  title={c.name}
+                  className={cn(c.h ?? "h-8", "w-auto opacity-75 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0")}
+                />
+              ) : (
+                <span className="font-display text-xl font-semibold whitespace-nowrap text-ink/60">{c.name}</span>
+              )}
             </li>
           ))}
         </ul>
-      </div>
+      </Container>
     </section>
   );
 }
